@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All rights reserved"
+
+[[mods]]
+modId = "createcraft_lumina"
+version = "1.5.1"
+displayName = "CreateCraft Events"
+description = "Astronomy event crates, missions and Lumina equipment for CreateCraft."
+
+[[mixins]]
+config = "createcraft_lumina.mixins.json"
+
+[[dependencies.createcraft_lumina]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.265,21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.createcraft_lumina]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.createcraft_lumina]]
+modId = "createcraft_player_utils"
+type = "required"
+versionRange = "[2.0.0]"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.coded.lumina.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["EventCrateRulesMixin", "EventCrateRewardMixin", "CrateSpotAccess", "CratePrizeAccess", "MissionsMixin", "UiAccess", "PlayerStyleAccess"],
+  "client": ["ClientUiMixin", "MissionsScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
+

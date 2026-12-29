@@ -1,0 +1,344 @@
+{
+  "events": [
+    {
+      "id": "astronomy",
+      "crate": "event",
+      "name": "Astronomy Event Crate",
+      "color": "#A98BFF",
+      "startsAt": null,
+      "endsAt": null,
+      "prizes": [
+        {
+          "item": "createcraft_lumina:lumina_core",
+          "count": 1,
+          "weight": 1,
+          "announce": true,
+          "exclusive": true
+        },
+        {
+          "item": "createcraft_lumina:lumina_upgrader",
+          "count": 1,
+          "weight": 2,
+          "announce": true,
+          "exclusive": true
+        },
+        {
+          "item": "minecraft:netherite_ingot",
+          "count": 1,
+          "weight": 5,
+          "announce": true
+        },
+        {
+          "item": "rocketnautics:jetpack",
+          "count": 1,
+          "weight": 3,
+          "announce": true
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 4,
+          "weight": 20,
+          "announce": false
+        },
+        {
+          "item": "minecraft:amethyst_shard",
+          "count": 32,
+          "weight": 19,
+          "announce": false
+        },
+        {
+          "item": "rocketnautics:titanium_ingot",
+          "count": 4,
+          "weight": 40,
+          "announce": false
+        },
+        {
+          "item": "createnuclear:uranium_rod",
+          "count": 4,
+          "weight": 3,
+          "announce": true,
+          "exclusive": false
+        },
+        {
+          "item": "numismatics:sprocket",
+          "count": 2,
+          "weight": 7,
+          "announce": false,
+          "exclusive": false
+        }
+      ],
+      "missions": [
+        {
+          "title": "Houston, We Have a Fuel Problem",
+          "kind": "deliver",
+          "target": "createdieselgenerators:biodiesel_bucket",
+          "amount": 32,
+          "description": "Our rockets won't run on hopes and dreams, so start squeezing those seeds!"
+        },
+        {
+          "title": "Starlight Foundry",
+          "kind": "deliver",
+          "target": "create:precision_mechanism",
+          "amount": 64,
+          "description": "Building a starship takes a lot of tiny, annoying gears that love to fail on the last step."
+        },
+        {
+          "title": "Uranium Fever",
+          "kind": "deliver",
+          "target": "createnuclear:uranium_rod",
+          "amount": 16,
+          "description": "If it glows in the dark, it’s definitely powerful enough to launch us to the moon."
+        },
+        {
+          "title": "Heavy Metal Meteor",
+          "kind": "deliver",
+          "target": "advancednetherite:netherite_iron_ingot",
+          "amount": 8,
+          "description": "Harvest the rarest alloys to shield our hull from solar radiation."
+        },
+        {
+          "title": "Orbital Defense System",
+          "kind": "deliver",
+          "target": "createbigcannons:he_shell",
+          "amount": 12,
+          "description": "You never know what kind of space pirates might be lurking behind the next asteroid."
+        },
+        {
+          "title": "Deep Space Signals",
+          "kind": "place",
+          "target": "create_radar:radar_dish_block",
+          "amount": 64,
+          "description": "Set up a planetary array to listen for aliens - or just spy on enemy bases."
+        },
+        {
+          "title": "Find the hidden gem",
+          "kind": "mine",
+          "target": "minecraft:deepslate_emerald_ore",
+          "amount": 1,
+          "description": "It is completely necessary to launch a rocket."
+        },
+        {
+          "title": "Cosmic Engine Room",
+          "kind": "deliver",
+          "target": "createaddition:alternator",
+          "amount": 4,
+          "description": "Generate enough gigawatts to jump-start a dying star."
+        },
+        {
+          "title": "Astro-Botanist",
+          "kind": "deliver",
+          "target": "minecraft:glow_berries",
+          "amount": 128,
+          "description": "We need natural, bioluminescent lighting for our deep-space colonies."
+        },
+        {
+          "title": "Lunar Railway",
+          "kind": "place",
+          "target": "railways:track_phantom",
+          "amount": 256,
+          "description": "Lay down invisible tracks so it looks like our trains are literally flying through space."
+        },
+        {
+          "title": "Dark Matter Extraction",
+          "kind": "deliver",
+          "target": "createdieselgenerators:crude_oil_bucket",
+          "amount": 32,
+          "description": "Drill deep into the planet's crust to extract the black gold needed for rocket propulsion."
+        },
+        {
+          "title": "Void Fisherman",
+          "kind": "fish",
+          "target": "minecraft:pufferfish",
+          "amount": 2,
+          "description": "They look like tiny, spiky puffer-planets, and our space station aquarium is looking empty."
+        },
+        {
+          "title": "Satellite Telemetry",
+          "kind": "deliver",
+          "target": "computercraft:computer_advanced",
+          "amount": 32,
+          "description": "Someone has to calculate the orbital trajectories, and it’s definitely not going to be me."
+        },
+        {
+          "title": "Pressurized Hull",
+          "kind": "deliver",
+          "target": "create:sturdy_sheet",
+          "amount": 64,
+          "description": "Space is a vacuum, so please make sure our ship doesn't pop like a balloon."
+        },
+        {
+          "title": "Solar Flare",
+          "kind": "deliver",
+          "target": "create:blaze_cake",
+          "amount": 32,
+          "description": "Superheat your blaze burners to simulate the core of a red giant."
+        },
+        {
+          "title": "Aeronautical Pioneer",
+          "kind": "deliver",
+          "target": "aeronautics:smart_propeller",
+          "amount": 16,
+          "description": "Defy gravity and take your factory into the upper atmosphere."
+        },
+        {
+          "title": "Rocket Fuel Distiller",
+          "kind": "deliver",
+          "target": "createdieselgenerators:gasoline_bucket",
+          "amount": 16,
+          "description": "Biodiesel was just the warm-up; now we need the high-octane stuff to break orbit."
+        },
+        {
+          "title": "Celestial Photography",
+          "kind": "deliver",
+          "target": "exposure:camera",
+          "amount": 19,
+          "description": "We need high-resolution snapshots of the nebula - no filters, no excuses.",
+          "requirements": [
+            {
+              "target": "exposure:camera",
+              "amount": 16
+            },
+            {
+              "target": "vista:television",
+              "amount": 2
+            },
+            {
+              "target": "vista:hollow_cassette",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "title": "Reactor Meltdown Prevention",
+          "kind": "deliver",
+          "target": "createnuclear:lead_block",
+          "amount": 32,
+          "description": "Unless you want to glow brighter than a supernova, line the cockpit with heavy lead."
+        },
+        {
+          "title": "Interstellar Sommelier",
+          "kind": "deliver",
+          "target": "create_winery:bordeaux",
+          "amount": 4,
+          "description": "Celebrating a successful moon landing requires something much classier than suspicious stew."
+        },
+        {
+          "title": "Cosmic Soundwaves",
+          "kind": "craft",
+          "target": "minecraft:jukebox",
+          "amount": 8,
+          "description": "Broadcast Earth's greatest hits into the void so aliens know we have good taste.",
+          "requirements": [
+            {
+              "target": "minecraft:jukebox",
+              "amount": 4
+            },
+            {
+              "target": "immersive_melodies:bagpipe",
+              "amount": 2
+            },
+            {
+              "target": "immersive_melodies:handpan",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "title": "Zero-G Hydraulics",
+          "kind": "deliver",
+          "target": "aeronautics_utility_objects:giant_hydraulic_rod",
+          "amount": 4,
+          "description": "Build extendable docking arms that won't jam when frozen in absolute zero.",
+          "requirements": [
+            {
+              "target": "aeronautics_utility_objects:giant_hydraulic_rod",
+              "amount": 2
+            },
+            {
+              "target": "aeronautics_utility_objects:hydraulic_regulator",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "title": "Alien Cuisine",
+          "kind": "deliver",
+          "target": "farmersdelight:squid_ink_pasta",
+          "amount": 16,
+          "description": "It looks like dark matter on a plate, which makes it the official dish of the space program."
+        },
+        {
+          "title": "Neutron Star Core",
+          "kind": "mine",
+          "target": "minecraft:ancient_debris",
+          "amount": 20,
+          "description": "Dig up the densest matter in the universe - and no, your quarry can't do this for you."
+        },
+        {
+          "title": "Spacewalk Tether",
+          "kind": "deliver",
+          "target": "minecraft:chain",
+          "amount": 512,
+          "description": "Tie yourself to the hull unless you want to become a permanent satellite."
+        },
+        {
+          "title": "Cryogenic Stasis",
+          "kind": "deliver",
+          "target": "minecraft:blue_ice",
+          "amount": 256,
+          "description": "Pack the crew in ultra-dense ice for the 400-year trip to the next galaxy."
+        },
+        {
+          "title": "Lunar Greenhouse",
+          "kind": "place",
+          "target": "farmersdelight:rich_soil",
+          "amount": 32,
+          "description": "Terraform a barren moon crater so our astronauts can finally eat a fresh salad."
+        },
+        {
+          "title": "Deep Core Drilling",
+          "kind": "place",
+          "target": "createoreexcavation:drilling_machine",
+          "amount": 1,
+          "description": "Crack open the planetary crust to find veins of rare cosmic isotopes."
+        },
+        {
+          "title": "Micro-Meteorite Shielding",
+          "kind": "deliver",
+          "target": "minecraft:tinted_glass",
+          "amount": 128,
+          "description": "Block out blinding UV rays from nearby pulsars without ruining the scenic view."
+        },
+        {
+          "title": "Quantum Entanglement",
+          "kind": "deliver",
+          "target": "createendertransmission:energy_transmitter",
+          "amount": 4,
+          "description": "Send rotational power across lightyears without lagging the server."
+        },
+        {
+          "title": "Deep Sea Leviathan",
+          "kind": "fish",
+          "target": "minecraft:nautilus_shell",
+          "amount": 1,
+          "description": "Study these ancient spiral shells to design more aerodynamic rocket nose cones."
+        },
+        {
+          "title": "Hyperdrive Cooling Loop",
+          "kind": "deliver",
+          "target": "create:honey_bucket",
+          "amount": 16,
+          "description": "Turns out thick, sticky honey is surprisingly effective at absorbing warp-core heat."
+        },
+        {
+          "title": "The Final Frontier",
+          "kind": "deliver",
+          "target": "minecraft:nether_star",
+          "amount": 1,
+          "description": "Capture a literal miniature star in a jar to power the entire space station."
+        }
+      ]
+    }
+  ],
+  "broadcastMinutes": 10
+}

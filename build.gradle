@@ -1,0 +1,62 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+
+group = 'io.coded.createcraft'
+version = '1.5.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.265'
+    mods { createcraft_lumina { sourceSet sourceSets.main } }
+    runs {
+        client {
+            client()
+            if (project.hasProperty('visualTest')) gameDirectory = project.file('run-visual')
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            if (project.hasProperty('fullPack') || project.hasProperty('packTest')) {
+                gameDirectory = project.file(project.hasProperty('fullPack') ? 'run-full' : 'run-pack-server')
+                systemProperty 'createcraft.test.dedicated', 'true'
+                systemProperty 'log4j2.configurationFile', project.file('build/moddev/serverLog4j2.xml').toURI().toASCIIString()
+            }
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'createcraft_lumina'
+            if (project.hasProperty('packTest')) {
+                gameDirectory = project.file('run-pack')
+                systemProperty 'createcraft.test.fullpack', 'true'
+            }
+        }
+    }
+}
+
+// Player Utils is supplied separately and is never embedded in the output.
+def playerUtils = files('libs/createcraft-player-utils-neoforge-1.21.1-2.0.0.jar')
+dependencies {
+    compileOnly playerUtils
+}
+def stagePlayerUtils = tasks.register('stagePlayerUtils', Copy) {
+    from playerUtils
+    into layout.projectDirectory.dir(project.hasProperty('visualTest') ? 'run-visual/mods' :
+            project.hasProperty('fullPack') ? 'run-full/mods' :
+            project.hasProperty('packServer') ? 'run-pack-server/mods' :
+            project.hasProperty('packTest') ? 'run-pack/mods' : 'run/mods')
+}
+tasks.matching { it.name in ['runClient', 'runServer', 'runGameTestServer'] }.configureEach {
+    dependsOn stagePlayerUtils
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-proc:none']
+}
+tasks.named('jar', Jar) {
+    archiveBaseName = 'createcraft-events'
+    exclude '**/EventGameTests*', '**/FullPackVerification*', '**/structure/event_test_empty.nbt'
+    manifest { attributes('Implementation-Version': project.version) }
+}
+
